@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InDrive Route Optimizer</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1><i class="fa-solid fa-route"></i> InDrive Route Optimizer</h1>
+        <p>Умная тепловая карта с показом превышения скоростей</p>
+    </header>
+
+    <div class="container">
+        <div class="map-container">
+            <div id="map"></div>
+            <div class="map-controls">
+                <button class="btn-control" id="toggle-heatmap">
+                    <i class="fas fa-fire"></i> <span>Тепловая карта</span>
+                </button>
+                <button class="btn-control" id="toggle-traffic">
+                    <i class="fas fa-traffic-light"></i> <span>Дорожные события</span>
+                </button>
+                
+            </div>
+        </div>
+    </div>
+
+    <div class="loading" id="loading">
+        <div class="loading-content">
+            <i class="fas fa-spinner fa-spin"></i>
+            <p>Загрузка данных...</p>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet.heat@0.2.0/dist/leaflet-heat.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="module" src="js/map.js"></script>
+    <script type="module" src="js/api.js"></script>
+    <script type="module" src="js/traffic.js"></script>
+    <script type="module" src="js/route.js"></script>
+    <script type="module" src="js/ui.js"></script>
+    <script type="module" src="js/utils.js"></script>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
