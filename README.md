@@ -13,29 +13,45 @@
         git clone https://github.com/Kil41k/gpsInDriveDecent4
         cd gpsInDriveDecent4
 
-    2. Создайте виртуальное окружение и активируйте его:
+    2. Датасет:
+
+        Скачайте датасет по этой ссылке (https://drive.google.com/drive/folders/19SleRsMcg_943IdyXtrYBMbOdc1txBik)
+        Переместите его в папку проекта
+        Убедитесь что он называется geo_locations_astana_hackathon и является файлом
+
+    3. Создайте виртуальное окружение и активируйте его:
 
         python -m venv venv
         source venv/bin/activate   # Linux / Mac
         venv\Scripts\activate      # Windows
 
-    3. Установите зависимости:
+    4. Установите зависимости:
 
         pip install -r requirements.txt
 
 
-    4. Выполните миграции:
+    5. Выполните миграции:
 
+        cd gpsInDrive
         python manage.py migrate
 
 
-    5. Запустите сервер:
+    6. Запустите сервер(Backend):
 
         python manage.py runserver
+        
         cd indrive_dashboard_frontend
         python -m http.server 5500
 
-    6. Откройте сайт:
+    7. Запустите сервер(Frontend):
+
+        Откройте новую консоль не закрывая старую 
+        source venv/bin/activate   # Linux / Mac
+        venv\Scripts\activate      # Windows    
+        cd indrive_dashboard_frontend
+        python -m http.server 5500
+
+    8. Откройте сайт:
 
         http://127.0.0.1:5500/index.html
 

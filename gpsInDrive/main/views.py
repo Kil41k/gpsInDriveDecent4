@@ -4,7 +4,7 @@ from rest_framework.decorators import api_view
 from rest_framework.response import Response
 
 # Загружаем CSV один раз
-df = pd.read_csv("geo_locations_astana_hackathon")
+df = pd.read_csv("../geo_locations_astana_hackathon")
 
 # Фильтрация «мусора»
 
